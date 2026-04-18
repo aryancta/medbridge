@@ -1,0 +1,11 @@
+**/node_modules
+**/.next
+**/dist
+**/__pycache__
+**/*.pyc
+**/.venv
+**/.git
+**/.env
+**/terminals
+frontend/npm-debug.log
+backend/data/*.db

@@ -1,0 +1,45 @@
+{
+  "video_script": [
+    {"goto": "/", "wait_ms": 2500, "caption": "MedBridge — medical documents in your language"},
+    {"scroll": 500, "wait_ms": 1500, "caption": "Built for immigrants, elderly, caregivers"},
+    {"click": "a:has-text('Translate a document')", "wait_ms": 1800, "caption": "Start a new briefing"},
+    {"click": "button:has-text('Español')", "wait_ms": 900, "caption": "Pick your language"},
+    {"click": "button:has-text('Try a lab report')", "wait_ms": 5500, "caption": "Load a sample lab report"},
+    {"scroll": 200, "wait_ms": 1500, "caption": "Plain-language summary, at 6th grade level"},
+    {"hover": ".severity-pulse", "wait_ms": 1600, "caption": "Color-coded severity for every key value"},
+    {"scroll": 500, "wait_ms": 1500, "caption": "Auto-generated questions to ask your doctor"},
+    {"click": "button:has-text('Share')", "wait_ms": 1800, "caption": "Generate a caregiver share link"},
+    {"click": "button[aria-label='Ask a question']", "wait_ms": 1800, "caption": "Voice Q&A grounded in your document"}
+  ],
+  "screenshot_shots": [
+    {"path": "/", "description": "Landing page — warm hero, plain-language promise", "wait_ms": 2500},
+    {"path": "/upload", "description": "Upload page with 8-language pill group and samples", "wait_ms": 2000},
+    {"path": "/history", "description": "Document history populated with seeded briefings", "wait_ms": 1800}
+  ],
+  "submission": {
+    "inspiration": "We kept hearing the same story from friends and family: a confused parent holding a lab printout they can't decode, an abuela trying to translate discharge papers over the phone, a caregiver trying to piece together what 'LDL 160' means. Generic chatbots don't ground their answers in the actual document, and translators don't flag what's dangerous. We wanted a single warm place that turns a scary piece of paper into a clear, multilingual, actionable briefing — in under a minute.",
+    "what_it_does": "MedBridge lets anyone photograph or upload a medical document (lab result, discharge summary, prescription). OCR extracts the text, an LLM returns a structured briefing in the user's language — plain-language summary at 6th-grade reading level, a glossary, color-coded severity cards for every key value, 5-7 personalized 'questions to ask your doctor', and a simplified caregiver summary you can share via a read-only link. Voice Q&A lets users ask follow-ups in their language and hear the answer spoken back.",
+    "how_we_built_it": "Next.js 14 App Router + TypeScript + Tailwind + shadcn-style components for the UI; Framer Motion for the document-morphing hero; Web Speech API for STT/TTS across all 8 supported languages. The backend is FastAPI + SQLAlchemy on SQLite with a dual-mode LLM service: if an OPENAI_API_KEY is present we call a JSON-mode chat completions endpoint; otherwise we fall back to hand-crafted, language-aware mock briefings so the demo works anywhere with zero keys. Everything ships as a single Docker image that launches FastAPI on :8000 and Next.js on :3000.",
+    "challenges": "The hardest problem was designing a JSON schema strict enough that the LLM consistently produces severity-tagged values we can render as cards — and crafting a mock layer that respects the same schema so demos never break. Localizing not just the summary but also the severity 'plain_explanation' and caregiver warnings across eight languages, without making each language feel like a machine translation, took real writing work.",
+    "accomplishments": "A genuinely useful, polished product in a weekend: 8 languages end-to-end, voice input + output, a shareable caregiver view, auto-generated doctor questions you can print, and a pulsing-red severity system that is readable without relying on color alone. The landing page actually tells a story, and every button on the site does something.",
+    "what_we_learned": "Grounding matters more than model choice. Anchoring every answer to 'your document' — and giving the UI persistent scaffolding (key values, glossary, reading level) — made the assistant feel dramatically more trustworthy than a raw chatbox. We also learned that the caregiver share mode is the sleeper feature — it's the thing testers reached for first.",
+    "whats_next": "1) Real OCR quality on phone photos via a fine-tuned vision model. 2) Longitudinal tracking so chronic-illness patients can see trends across uploads. 3) Clinician-facing mode that exports a structured JSON summary for EHR integration. 4) Offline-first mobile app for communities with poor connectivity. 5) Red-team auditing of the LLM's plain-language outputs with clinicians.",
+    "built_with": [
+      "next.js-14",
+      "typescript",
+      "tailwindcss",
+      "shadcn-ui",
+      "framer-motion",
+      "lucide-react",
+      "fastapi",
+      "sqlalchemy",
+      "sqlite",
+      "pytesseract",
+      "pypdf",
+      "web-speech-api",
+      "openai-api",
+      "docker"
+    ],
+    "category_hint": "Health & accessibility / Best use of AI for social good"
+  }
+}
