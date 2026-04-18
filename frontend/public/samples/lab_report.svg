@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" rx="14" fill="#f8fafc"/>
+  <rect x="16" y="14" width="288" height="20" rx="4" fill="#1e88e5"/>
+  <text x="28" y="28" font-family="Inter,Arial" font-size="11" font-weight="700" fill="white">MERCY CITY LAB</text>
+  <g font-family="Inter,Arial" font-size="10" fill="#334155">
+    <text x="24" y="60">LDL 160 mg/dL</text>
+    <text x="24" y="80">HDL  38 mg/dL</text>
+    <text x="24" y="100">TRIG 210 mg/dL</text>
+    <text x="24" y="120">A1c 5.9 %</text>
+    <text x="24" y="140">HGB 11.8 g/dL</text>
+  </g>
+  <circle cx="260" cy="60" r="8" fill="#ef4444"/>
+  <circle cx="260" cy="80" r="8" fill="#f59e0b"/>
+  <circle cx="260" cy="100" r="8" fill="#ef4444"/>
+  <circle cx="260" cy="120" r="8" fill="#f59e0b"/>
+  <circle cx="260" cy="140" r="8" fill="#f59e0b"/>
+</svg>

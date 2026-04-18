@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#ecfdf5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#1e88e5"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="280" fill="url(#bg)" rx="18"/>
+  <!-- Original document card -->
+  <g transform="translate(40,40) rotate(-3)">
+    <rect width="260" height="200" rx="12" fill="white" stroke="#e2e8f0"/>
+    <rect x="16" y="14" width="228" height="18" rx="3" fill="#1e88e5"/>
+    <text x="24" y="27" font-family="Inter,Arial" font-size="10" font-weight="700" fill="white">MERCY CITY LAB  PATIENT REPORT</text>
+    <g font-family="monospace" font-size="11" fill="#334155">
+      <text x="24" y="58">LDL Cholesterol .......... 160 mg/dL</text>
+      <text x="24" y="78">HDL Cholesterol ..........  38 mg/dL</text>
+      <text x="24" y="98">Triglycerides ............ 210 mg/dL</text>
+      <text x="24" y="118">Hemoglobin A1c ........... 5.9 %</text>
+      <text x="24" y="138">Hemoglobin ............... 11.8 g/dL</text>
+      <text x="24" y="158">Platelets ................ 240</text>
+    </g>
+  </g>
+
+  <!-- Arrow / transform -->
+  <g transform="translate(322,130)">
+    <circle r="24" fill="url(#accent)"/>
+    <path d="M -6 -8 L 8 0 L -6 8 Z" fill="white"/>
+  </g>
+
+  <!-- Briefing card -->
+  <g transform="translate(372,50) rotate(3)">
+    <rect width="300" height="210" rx="12" fill="white" stroke="#c7d2fe"/>
+    <rect x="16" y="16" width="110" height="20" rx="10" fill="#10b98122"/>
+    <text x="24" y="30" font-family="Inter,Arial" font-size="10" font-weight="700" fill="#047857">PLAIN · 6TH GRADE · ES</text>
+    <text x="16" y="60" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#0f172a">Su colesterol está un poco alto.</text>
+    <text x="16" y="80" font-family="Inter,Arial" font-size="11" fill="#475569">La buena noticia: sus plaquetas y</text>
+    <text x="16" y="94" font-family="Inter,Arial" font-size="11" fill="#475569">glóbulos blancos están bien.</text>
+    <!-- severity chips -->
+    <g transform="translate(16,112)">
+      <rect width="80" height="40" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+      <text x="10" y="18" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#b91c1c">160</text>
+      <text x="10" y="33" font-family="Inter,Arial" font-size="9" fill="#b91c1c">LDL</text>
+
+      <g transform="translate(92,0)">
+        <rect width="80" height="40" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+        <text x="10" y="18" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#b45309">38</text>
+        <text x="10" y="33" font-family="Inter,Arial" font-size="9" fill="#b45309">HDL</text>
+      </g>
+      <g transform="translate(184,0)">
+        <rect width="80" height="40" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+        <text x="10" y="18" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#047857">240</text>
+        <text x="10" y="33" font-family="Inter,Arial" font-size="9" fill="#047857">Plaquetas</text>
+      </g>
+    </g>
+    <g transform="translate(16,172)">
+      <circle cx="8" cy="8" r="8" fill="#1e88e5"/>
+      <text x="22" y="12" font-family="Inter,Arial" font-size="10" fill="#334155">7 preguntas listas para su médico</text>
+    </g>
+  </g>
+</svg>

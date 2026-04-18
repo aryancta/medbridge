@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" rx="14" fill="#f8fafc"/>
+  <rect x="16" y="14" width="288" height="20" rx="4" fill="#f59e0b"/>
+  <text x="28" y="28" font-family="Inter,Arial" font-size="11" font-weight="700" fill="white">BROOKSIDE FAMILY CLINIC  Rx</text>
+  <g font-family="Inter,Arial" font-size="10" fill="#334155">
+    <text x="24" y="60">Metformin 500 mg  BID with meals</text>
+    <text x="24" y="80">Atorvastatin 20 mg  QHS</text>
+    <text x="24" y="100">Aspirin 81 mg  QD</text>
+    <text x="24" y="120">Avoid grapefruit juice</text>
+    <text x="24" y="140">Refills: 3</text>
+  </g>
+</svg>
